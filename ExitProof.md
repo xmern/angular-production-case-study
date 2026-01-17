@@ -1,31 +1,32 @@
 # Exit Proof
 
-
+I have built and maintained real production systems under constraints, including user-facing applications and backend services.
 
 ## 1. Real systems I’ve built
-- Angular frontend for a survey, over 2000 people were surveyed
-- Angular frontend for a company's page (a website about the company, their services and how you can order)
-- Currently working on a voting saas angular frontend
-- Fast Api backend for a job matchin platform, worked on the rating module firebase messaging feature, and      multimedia chat features
+- Angular frontend for a survey platform used by 2,000+ users
+- Angular frontend for a company website showcasing services and customer onboarding
+- Currently developing an Angular frontend for a voting SaaS platform
+- FastAPI backend for a job-matching platform, including:
+  - User rating and feedback modules
+  - Firebase messaging integration
+  - Multimedia chat features
 
 ## 2. Hard technical problems I’ve solved
-- Angular Authentication and security
-- State managegement with NgRx
-- Improved management of large dataset using pagination, debouncing techniques, lazy loading
-- created interactive user friendly uis
-- Angular component architecture
+- Implemented secure authentication flows in Angular applications
+- Designed scalable state management using NgRx
+- Improved performance on large datasets using pagination, debouncing, and lazy loading
+- Built interactive, user-friendly UIs for complex workflows
+- Designed clean Angular component architectures for maintainability
 
 ## 3. Skills I trust myself in
-- Turning vague requirements into working UI
-- Angular component architecture
-- creating responsive webpages that adapt accros desktop and mobile devices
-- creating feature mudules with fast api
-- writing full stack applications front and back
+- Turning vague or incomplete requirements into working, usable interfaces
+- Angular component and module architecture
+- Building responsive web applications for desktop and mobile
+- Designing backend feature modules with FastAPI
+- Developing full-stack applications end-to-end
 
-## 4. weak Points, skills i do not have or need to improve
-- little dev ops skills (kubernetes , orchestration, deployment of apps)
-- Daatabse management im used to using odms and or orms
-- my fastapi skills are solid but not as experienced as angular i have a year experience with fastapi although to be fair i learnt it on the job picked it up and made very meaningful contributions while working on the project due to my skill level and experience
-- Cloud ( i took acourse on cloud computiong but could not do much and expand those skills because i couldnt afford to keep my aws account)
-- my uis look great and functional ut im not used to making personal sites that need to look fancy and have graphic designer level visuals
-
+## 4. Growth areas (actively improving)
+- DevOps and deployment (containers, orchestration, CI/CD)
+- Database design beyond ORMs/ODMs
+- Cloud infrastructure (limited by access, not interest or capability)
+- High-end visual design (strong functional UI, improving aesthetic polish)
